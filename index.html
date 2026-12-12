@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arvian Genesis | Commercial spaces for sale and lease, Vasai East</title>
+<meta name="description" content="Commercial spaces from 600 to 12,000 sq. ft. for sale and long-term lease at Arvian Genesis, Madhuban, Vasai East.">
+<link rel="preload" as="image" href="IMG-20261207-WA0004.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070a12;--gold:#e2c796;--clay:#a9503a;--text:#f3eee5;--mute:#b4b5be;--line:rgba(226,199,150,.22);--ease:cubic-bezier(.16,1,.3,1);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--text);font:300 17px/1.7 Jost,system-ui,sans-serif}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,.num{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08}
+h1,h2{font-size:clamp(2.4rem,6.5vw,6rem);max-width:13ch}
+.rera{position:absolute;top:16px;right:16px;z-index:5;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);padding:10px 14px 10px 10px;background:rgba(7,10,18,.82);border:1px solid var(--line);border-radius:16px;font-size:18px;font-weight:400;line-height:1.4;overflow-wrap:anywhere}
+.qr{flex:none;width:110px;height:110px;background:#fff url(IMG-20261207-WA0000.jpg) -13.3px -1655.6px/1422px no-repeat}
+.scene{position:relative;height:100vh;height:100svh;overflow:hidden}
+.scene>img{width:100%;height:100%;object-fit:cover}
+.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--ink),rgba(7,10,18,.6) 38%,transparent 70%)}
+.copy{position:absolute;z-index:1;left:6%;right:6%;bottom:11%}
+.copy p{max-width:46ch;margin-top:16px;font-size:1.15rem}
+.btn{display:inline-block;margin:24px 10px 0 0;padding:14px 32px;border:1px solid var(--gold);border-radius:40px;font-size:16px;font-weight:400;text-decoration:none;transition:transform .5s var(--ease),box-shadow .5s,background .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(226,199,150,.28)}
+.solid{background:var(--gold);color:var(--ink)}
+/* scroll story, switched on by script */
+.fx #story{height:360vh}
+.fx .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.fx .scene{position:absolute;inset:0;height:100%}
+.fx .scene>img{will-change:transform}
+.fx .copy>*{opacity:0;transform:translateY(46px);transition:opacity .9s var(--ease),transform 1.2s var(--ease),box-shadow .5s,background .3s}
+.fx .on .copy>*{opacity:1;transform:none}
+.fx .copy>:nth-child(2){transition-delay:.1s}
+.fx .copy>:nth-child(n+3){transition-delay:.2s}
+.fx .scene:not(.on) .copy{pointer-events:none}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--clay),var(--gold));transform-origin:0 0;transform:scaleX(0);z-index:9}
+/* opening curtain, echoing the tower's vertical fins */
+.curtain{position:fixed;inset:0;z-index:8;display:flex;pointer-events:none}
+.curtain i{flex:1;background:var(--ink);border-right:1px solid var(--clay);animation:lift 1.3s cubic-bezier(.77,0,.18,1) forwards;animation-delay:calc(var(--i)*.09s + .25s)}
+@keyframes lift{to{transform:translateY(-101%);visibility:hidden}}
+section{width:min(1150px,90%);margin:auto;padding:120px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+h2{font-size:clamp(2rem,4.2vw,3.6rem)}
+.glass{padding:clamp(24px,4vw,48px);border:1px solid var(--line);border-radius:40px;background:radial-gradient(120% 90% at 100% 0,rgba(169,80,58,.28),transparent 60%),#10162a;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+.num{font-size:clamp(3.6rem,8vw,6.6rem);color:var(--gold);font-variant-numeric:tabular-nums}
+.num small{font:300 1.1rem Jost,sans-serif;color:var(--mute);margin-left:10px}
+input[type=range]{width:100%;height:44px;accent-color:var(--gold)}
+.row{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pick input{position:absolute;opacity:0}
+.pick span{display:block;padding:8px 20px;border:1px solid var(--line);border-radius:30px;cursor:pointer;transition:background .4s}
+.pick input:checked+span{background:var(--clay)}
+.pick input:focus-visible+span,a:focus-visible,input[type=range]:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.poster{width:100%;max-width:440px;height:auto;margin:auto;border-radius:200px 200px 24px 24px}
+.phone{margin-top:14px;font-size:18px;font-weight:500}
+.fine{color:var(--mute);font-size:.88rem}
+footer{width:min(1150px,90%);margin:auto;padding:0 0 40px}
+.fx .rise{opacity:0;transform:translateY(70px) scale(.97);transition:opacity 1s var(--ease),transform 1.3s var(--ease)}
+.fx .rise.in{opacity:1;transform:none}
+@media(max-width:800px){.split{grid-template-columns:1fr;gap:44px}section{padding:80px 0}.copy{bottom:6%}h1{font-size:2.5rem}}
+@media(prefers-reduced-motion:reduce){.curtain,#bar{display:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="curtain" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i></div>
+
+<div class="rera">
+  <div class="qr" role="img" aria-label="MahaRERA QR code for Arvian Genesis"></div>
+  <div>MahaRERA Reg. No.<br>PM1241012601715<br><a href="https://maharera.maharashtra.gov.in/">maharera.maharashtra.gov.in</a><div id="agent"></div></div>
+</div>
+
+<main>
+<div id="story"><div class="stage">
+  <div class="scene on">
+    <img src="IMG-20261207-WA0004.jpg" alt="Arvian Genesis tower against a blue sky" style="object-position:57% 30%">
+    <div class="copy"><h1>Arvian Genesis</h1><p>Commercial spaces for sale and long-term lease at Madhuban, Yashwant Smart City, Vasai East.</p><a class="btn solid" href="#space">Choose your space</a></div>
+  </div>
+  <div class="scene">
+    <img src="IMG-20261207-WA0001.jpg" alt="Planned retail frontage at dusk" style="object-position:38% 50%">
+    <div class="copy"><h2>Your brand, beautifully framed</h2><p>600 to 12,000 sq. ft. for showrooms, retail outlets, corporate offices and businesses.</p></div>
+  </div>
+  <div class="scene">
+    <img src="IMG-20261207-WA0007.jpg" alt="Aerial night view of the landscaped rooftop" style="object-position:47% 40%">
+    <div class="copy"><h2>Life above the skyline</h2><p>A landscaped rooftop crowns a development with 2 and 3 BHK residences.</p></div>
+  </div>
+</div></div>
+
+<section id="space" class="split">
+  <div class="rise"><h2>Size it to your ambition</h2><p style="margin-top:18px">Set the area you need and whether you want to buy or lease. Your enquiry is written for you.</p></div>
+  <div class="glass rise">
+    <label for="area">Area required</label>
+    <div class="num"><output id="out">2,400</output><small>sq. ft.</small></div>
+    <input id="area" type="range" min="600" max="12000" step="100" value="2400">
+    <div class="row"><span>600</span><span>12,000</span></div>
+    <div class="pick" role="radiogroup" aria-label="Buy or lease">
+      <label><input type="radio" name="deal" value="buying" checked><span>Buy</span></label>
+      <label><input type="radio" name="deal" value="a long-term lease of"><span>Long-term lease</span></label>
+    </div>
+    <a id="wa" class="btn solid" target="_blank" rel="noopener" href="https://wa.me/918208160821">Enquire on WhatsApp</a>
+  </div>
+</section>
+
+<section class="split">
+  <img class="poster rise" src="IMG-20261207-WA0000.jpg" width="1280" height="1600" loading="lazy" alt="Arvian Genesis poster: 2 and 3 BHK residences, Madhuban Township, Vasai East">
+  <div class="rise">
+    <h2>Arrange a private discussion</h2>
+    <p style="margin-top:18px">For investment and business enquiries, speak to Aditya Pillai.</p>
+    <p class="phone">+91 82081 60821</p>
+    <a class="btn solid" href="tel:+918208160821">Call now</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/918208160821">Message on WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="fine">Images are artist’s impressions. Brand names and signage shown are illustrative and do not indicate confirmed tenants. Areas, availability, specifications and terms are subject to change; please verify project details on the MahaRERA website. This page is not an offer or a contract.</footer>
+
+<script>
+// If you are a MahaRERA-registered agent, put your number between the quotes
+const AGENT_RERA = "";
+const $ = s => document.querySelector(s);
+if (AGENT_RERA) $("#agent").textContent = "Agent No. " + AGENT_RERA;
+
+function enquiry() {
+  const size = Number($("#area").value).toLocaleString("en-IN");
+  $("#out").textContent = size;
+  const msg = `Hello, I am interested in ${$("input[name=deal]:checked").value} about ${size} sq. ft. of commercial space at Arvian Genesis.`;
+  $("#wa").href = "https://wa.me/918208160821?text=" + encodeURIComponent(msg);
+}
+document.addEventListener("input", enquiry);
+enquiry();
+
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("fx");
+  const io = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll(".rise").forEach(el => io.observe(el));
+
+  const story = $("#story"), scenes = [...document.querySelectorAll(".scene")];
+  const clamp = v => Math.min(1, Math.max(0, v));
+  let now = 0, running = false;
+
+  // Each new scene rises through an arch, like the crown of the tower
+  function draw() {
+    const span = story.offsetHeight - scenes[0].offsetHeight;
+    const goal = clamp(scrollY / span) * (scenes.length - 1);
+    now += (goal - now) * .09;               // easing gives the glide
+    if (Math.abs(goal - now) < .0005) now = goal;
+    scenes.forEach((s, i) => {
+      const t = i ? clamp((now - i + 1) * 1.15) : 1;
+      const out = clamp(now - i), r = (1 - t) * 50;
+      s.style.clipPath = `inset(${(1 - t) * 100}% ${(1 - t) * 14}% 0 round ${r}vw ${r}vw 0 0)`;
+      s.firstElementChild.style.transform = `scale(${1.04 + (1 - t) * .25 + out * .1})`;
+      s.style.filter = out ? `brightness(${1 - out * .6})` : "none";
+      s.classList.toggle("on", Math.round(now) === i);
+    });
+    $("#bar").style.transform = `scaleX(${clamp(scrollY / (document.body.scrollHeight - innerHeight))})`;
+    running = now !== goal;
+    if (running) requestAnimationFrame(draw);
+  }
+  const wake = () => { if (!running) { running = true; requestAnimationFrame(draw); } };
+  addEventListener("scroll", wake, { passive: true });
+  addEventListener("resize", wake);
+  draw();                                    // clip the later scenes straight away
+  scenes[0].classList.remove("on");
+  setTimeout(() => scenes[Math.round(now)].classList.add("on"), 800);  // headline follows the curtain
+}
+</script>
+</body>
+</html>
